@@ -1,0 +1,12 @@
+﻿node_modules
+apps/api/dist
+apps/api/coverage
+apps/web/build
+apps/web/.dart_tool
+services/ai/.venv
+services/ai/__pycache__
+services/ai/.pytest_cache
+**/__pycache__
+**/*.pyc
+.git
+.cursor

@@ -1,0 +1,11 @@
+{
+  "name": "real-time-triage-mvp",
+  "private": true,
+  "workspaces": [
+    "apps/api"
+  ],
+  "scripts": {
+    "api:dev": "npm --workspace apps/api run start:dev",
+    "api:test": "npm --workspace apps/api test"
+  }
+}
